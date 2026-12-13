@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17281f">
+  <meta name="description" content="Manual móvil de armado paso a paso de la cuatrimoto XYST405T">
+  <title>Armado XYST405T</title>
+  <link rel="preload" as="image" href="assets/foto-01.webp" fetchpriority="high">
+  <style>
+    :root{--ink:#17221c;--muted:#5d685f;--paper:#f5f3ea;--card:#fff;--green:#1c6b45;--green2:#dff2e7;--red:#8b2424;--line:#d7ddd7}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+    button,select,input{font:inherit} button,select{min-height:48px} button{cursor:pointer}
+    .safety{position:sticky;top:0;z-index:5;padding:9px 14px;background:var(--red);color:#fff;text-align:center;font-size:.82rem;font-weight:800}
+    header,main,footer{width:min(760px,100%);margin:auto} header{padding:22px 16px 12px} h1{margin:0;font-size:clamp(1.65rem,7vw,2.4rem);line-height:1.1} .sub{color:var(--muted);margin:.5rem 0 1rem}
+    .progress-wrap{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center} progress{width:100%;height:14px;accent-color:var(--green)}
+    nav{display:grid;grid-template-columns:1fr 56px;gap:8px;margin-top:14px} select{width:100%;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff} .go{border:0;border-radius:10px;background:var(--green);color:white;font-weight:800}
+    main{padding:0 12px 90px} article{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 28px #17332112}
+    .content{padding:18px} .kicker{color:var(--green);font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:.08em} h2{font-size:1.5rem;line-height:1.18;margin:.35rem 0 .55rem} h3{font-size:1rem;margin:1.25rem 0 .45rem} ol{padding-left:1.35rem} li+li{margin-top:.45rem}
+    figure{margin:0;background:#e9ece8} img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain} figcaption{padding:7px 12px;color:var(--muted);font-size:.78rem;background:#fff}
+    .alert{border-left:4px solid var(--red);background:#fff0ef;padding:10px 12px;border-radius:6px;margin:15px 0}
+    fieldset{border:1px solid var(--line);border-radius:12px;padding:10px;margin:18px 0 0} legend{font-weight:800} label.check{display:flex;gap:10px;align-items:flex-start;padding:9px 4px} input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--green)}
+    .actions{position:fixed;bottom:0;left:0;right:0;z-index:4;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px max(12px,calc((100% - 736px)/2));background:#ffffffed;border-top:1px solid var(--line);backdrop-filter:blur(8px)} .actions button{border:1px solid var(--green);border-radius:10px;background:#fff;color:var(--green);font-weight:800} .actions .next{background:var(--green);color:#fff}
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:.8rem}
+    @media(min-width:620px){article{display:grid;grid-template-columns:1.05fr .95fr} figure{grid-column:2;grid-row:1} .content{grid-column:1;grid-row:1}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<link rel="stylesheet" href="retomar.css"></head>
+<body>
+  <div class="safety">SEGURIDAD: batería desconectada · combustible cerrado · motor frío · vehículo estable</div>
+<style>
+#ayuda,.aux{max-width:736px;margin:14px auto;padding:16px;scroll-margin-top:95px}
+#ayuda{background:#103530;color:#f7fffa;border-radius:18px;box-shadow:0 8px 24px #132e2720}
+#ayuda h2{font-size:clamp(23px,5vw,32px);line-height:1.14;margin:8px 0;color:white}
+#ayuda small{color:#ace2cc;font-weight:700;letter-spacing:.055em}
+#ayuda p{margin:9px 0}
+#ayuda form,.arow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#ayuda button,#ayuda select,#ayuda input,.afile{min-height:44px;border:1px solid #639488;border-radius:10px;padding:9px 12px;background:#17483f;color:#fff;max-width:100%;font:inherit;cursor:pointer}
+#ayuda button:hover,.afile:hover{background:#226256}
+#ayuda input[type=search]{background:white;color:#132e28;min-width:120px;flex:1;cursor:text}
+#ayuda .primary{background:#ffe096;color:#222e25;font-weight:800;border:none}
+#ayuda select{width:100%;background:#133730}
+#ayuda .reply{background:#f4fbf9;color:#17362e;border-radius:12px;padding:14px;margin-top:12px}
+#ayuda .reply button{background:#115448}
+#ayuda .reply button[aria-pressed=true]{background:#ffe096;color:#123}
+#ayuda .reply h3{margin:0;color:#13493c}
+#ayuda .stop{border-left:4px solid #ac4929;background:#fff1e7;color:#762708;padding:10px}
+#ayuda .media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:8px}
+#ayuda .media a{color:#17483f;font-size:14px;font-weight:650}
+#ayuda .media img{width:100%;height:160px;object-fit:contain;background:#102d2b;border-radius:8px;display:block}
+#ayuda video{width:100%;max-height:52vh;background:#0d2927;border-radius:10px;display:block}
+#ayuda summary,.aux>summary{cursor:pointer;font-weight:700;min-height:44px;padding:10px 0}
+#ayuda .status{font-size:14px;color:#bcdfd6}
+#ayuda [hidden]{display:none}
+.aux{background:white;border-radius:14px;padding:6px 14px}
+#asback{display:block;text-align:center;padding:10px;color:#135647;font-weight:bold}
+#ayuda .afile{position:relative;display:inline-block}
+.afile input{position:absolute;inset:0;opacity:0;width:100%}
+.afile:focus-within{outline:3px solid orange}
+@media(max-width:760px){#ayuda,.aux{margin:10px}#ayuda{padding:13px}#ayuda .reply{padding:10px}}
+
+#ayuda{padding:18px;background:#123d39}
+#ayuda h2{margin:0;font-size:26px}
+#ayuda #azona{font-weight:700;margin-top:6px}
+#ayuda .reply{padding:14px}
+#ayuda .reply h3{font-size:21px;line-height:1.25;margin-bottom:10px}
+#ayuda .reply small{color:#24625b}
+#ayuda .reply .modes{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:0 0 15px}
+#ayuda .modes button{padding:5px;background:#e0efea;color:#123d39;font-size:15px}
+#ayuda .reply .lead img{display:block;width:100%;height:clamp(170px,31vh,360px);object-fit:contain;background:#142828;border-radius:10px}
+#ayuda .lead{display:block;color:#175a52;font-weight:650;font-size:15px}
+#ayuda .reply .choice{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+#ayuda .choice button{flex:1 1 110px}
+#ayuda .reply #orient{padding:12px;border-radius:8px;background:#e2f1eb;scroll-margin-top:95px}
+#ayuda .reply #orient:empty{display:none}
+#ayuda #ago{width:100%;margin-top:10px}
+#ayuda .afile{margin-top:12px}
+#ayuda #mine img{max-height:240px}
+#ayuda #ares{scroll-margin-top:85px}
+#ayuda #aclips{margin:8px 0}
+#ayuda details summary{line-height:1.45}
+#ayuda textarea{width:100%;padding:10px;font:inherit;border:1px solid #528076;border-radius:8px}
+#manual{max-width:760px;margin:auto;padding-bottom:95px}
+#manual>summary{padding:15px;color:#154941;cursor:pointer;font-weight:bold;text-align:center;background:white;border-radius:12px}
+#manual:not([open]) .actions{display:none}
+#manual .actions{position:sticky;bottom:0}
+#manual header{scroll-margin-top:80px}
+@media(max-width:520px){#ayuda{padding:12px;margin:6px}#ayuda .reply{padding:11px}.safety{font-size:12px}}
+
+#ayuda .choice button,#ayuda .modes button,#ayuda #dudas button,#ayuda #seguir,#ayuda #abrirDudas{min-height:56px;line-height:1.2}
+#ayuda .choice:empty{display:none}
+#ayuda .choice:has([data-choice], [data-answer]){position:sticky;bottom:0;z-index:3;background:#f4fbf9;padding:8px 0;gap:10px;border-top:1px solid #bdd5cf}
+#ayuda .choice [data-choice=no],#ayuda .choice [data-answer="2"],#ayuda .choice [data-answer="3"]{background:#fff0d8;color:#703909;border-color:#aa6726}
+#ayuda .choice [data-answer]{flex:1 1 65px;padding:6px;font-size:16px}
+#ayuda #dudas button{display:block;text-align:left;width:100%;margin:8px 0}
+#ayuda #dudas{max-height:45vh;overflow:auto}
+#ayuda #recuerdo{font-size:16px;margin:6px 0}
+#ayuda #volver{display:flex;gap:10px}
+#ayuda #volver button{flex:1}
+#visor{width:96vw;max-width:1100px;padding:8px;background:#102825;color:white;border:0;border-radius:14px}
+#visor::backdrop{background:#041814e8}
+#visor button{background:#fff;color:#123d39;min-height:56px;border-radius:9px;font-weight:bold;padding:12px;margin:4px}
+#visor div{overflow:auto;height:68vh}
+#visor img{display:block;width:100%;height:100%;object-fit:contain;max-width:none}
+#visor .zoom img{width:200%;height:auto}
+#visor p{margin:6px}
+#ayuda .reply #orient{scroll-margin-bottom:140px}
+
+#ayuda #ruta{margin:12px 0;padding:10px;background:#204d47;border-radius:14px}
+#ayuda #ruta>summary{background:#ffe096;color:#173c35;text-align:center;border-radius:9px;font-size:18px;padding:14px 5px}
+#ayuda #ruta button,#ayuda #ruta .afile{min-height:52px;margin:4px 0}
+#shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:8px}
+#shots img{width:100%;height:125px;object-fit:contain;background:#102924;border-radius:8px}
+#shots button,#parts select,#plan button{width:100%}
+#ayuda #parts label{display:block;margin:10px 0}
+#ayuda #plan{scroll-margin-top:88px}
+#ayuda #plan .primary{background:#ffdf91;color:#233e33}
+#ayuda #plan p{overflow-wrap:anywhere}
+#ayuda #proposal{color:#ffe8b5}
+</style>
+<section id="ayuda" aria-label="Asistente de taller">
+<small>XYST405T · ASISTENTE LOCAL</small>
+<h2>Guía de armado</h2>
+<details id="ruta">
+<summary>¿Qué sigue? · Usar fotos</summary>
+<p>Agrega hasta 6 fotos. Sirven una vista de lado, otra desde atrás y un detalle de la pieza. Puedes continuar sin fotos.</p>
+<div class="arow"><label class="afile">Tomar foto<input id="snap" type="file" accept="image/*" capture="environment"></label>
+<label class="afile">Elegir fotos<input id="album" type="file" multiple accept="image/*"></label></div>
+<div id="shots"></div>
+<p id="vmsg" role="status">Las fotos quedan en esta pantalla hasta que las quites o recargues.</p>
+<div id="proposal"></div>
+<div id="plan" class="reply" aria-live="polite"></div>
+<details id="inventory"><summary>Corregir lo que ya está armado</summary><div id="parts"></div></details>
+</details>
+<p id="recuerdo"></p><div id="volver"><button class="primary" id="seguir">Continuar</button><button id="abrirDudas" aria-expanded="false" aria-controls="dudas">Mis dudas</button></div>
+<div id="dudas" hidden></div><details id="consulta"><summary>Preguntar al asistente</summary>
+<form id="ayform"><input type="search" aria-label="Pregunta de taller" placeholder="La cadena no alcanza" maxlength="240" required><button class="primary">Buscar</button></form>
+<div class="arow" id="atajos"><button data-q="cadena no alcanza">Cadena</button><button data-q="cables sueltos">Cables</button><button data-q="amortiguador">Suspensión</button><button data-q="frenos">Frenos</button></div></details>
+<select id="azona" aria-label="Elegir conjunto"></select>
+<div id="ares" class="reply" aria-live="polite"></div>
+<p class="status">La IA local clasifica tu consulta y recupera referencias del manual. Las fotos se comparan con referencias locales. El resultado requiere tu confirmación. Tus fotos no salen de este dispositivo.</p>
+</section>
+<details class="aux"><summary>Revisar anclajes y aprietes · 3 controles</summary><section class="resume" aria-labelledby="resume-title">
+    <div class="kicker" id="resume-count">Tu punto de armado</div>
+    <h1 id="resume-title">Antes del apriete final</h1>
+    <p class="resume-state">Comprueba los soportes y la transmisión según el estado actual de la máquina.</p>
+    <div class="resume-step" aria-live="polite">
+      <h2 id="resume-check-title">Identifica qué sujeta cada perno</h2>
+      <p id="resume-look">Mira de lado el motor y los soportes del chasis, con el vehículo estable y sin trabajar por debajo.</p>
+      <p class="alert" id="resume-stop">No hagas el apriete final ni arranques si falta confirmar una fijación o su par de apriete.</p>
+    </div>
+    <button id="resume-yes" type="button">Ya lo verifiqué</button>
+    <button id="resume-no" type="button">No lo puedo confirmar</button>
+    <button id="resume-back" type="button">Volver a la revisión anterior</button>
+    <p id="resume-feedback" role="status"></p>
+    <noscript>Esta guía necesita JavaScript para guardar el avance. No aprietes ni arranques sin documentación del fabricante o revisión de un mecánico.</noscript>
+  </section></details>
+<a id="asback" href="#ayuda">↑ Volver al asistente</a>
+<dialog id="visor" aria-label="Detalle de la foto"><button id="cerrarFoto">Cerrar</button><button id="zoomFoto">Ampliar 2×</button><p></p><div><img alt=""></div></dialog>
+<script defer src="retomar.js"></script>
+<script defer src="asistente.js"></script>
+<details id="manual"><summary>Consultar el manual completo · 11 pasos</summary><header>
+    <h1>Armado XYST405T</h1>
+    <p class="sub">Guía móvil basada en las fotos originales de tu cuatrimoto.</p>
+    <div class="progress-wrap"><progress id="progress" value="0" max="100" aria-label="Progreso del armado"></progress><strong id="progressText">0%</strong></div>
+    <nav aria-label="Ir directamente a un paso"><select id="stepSelect" aria-label="Seleccionar paso"></select><button class="go" id="go" type="button" aria-label="Abrir paso">Ir</button></nav>
+  </header>
+  <main><article aria-live="polite">
+    <div class="content">
+      <div class="kicker" id="kicker">Paso 1 de 11</div><h2 id="title">Preparar el chasis y clasificar fijaciones</h2><p id="objective"></p>
+      <h3>Qué hacer</h3><ol id="actions"></ol><p class="alert" id="alert"></p>
+      <fieldset><legend>Confirmar antes de seguir</legend><div id="checks"></div></fieldset>
+    </div>
+    <figure><img id="photo" src="assets/foto-01.webp" width="720" height="960" fetchpriority="high" alt="Preparar el chasis y clasificar fijaciones"><figcaption>Foto original XYST405T — toca para ampliar</figcaption></figure>
+  </article></main>
+  <div class="actions"><button id="prev" type="button">← Anterior</button><button class="next" id="next" type="button">Siguiente →</button></div>
+  <footer>El progreso se guarda solo en este dispositivo. Los torques deben confirmarse con documentación del componente.</footer></details>
+  <script>
+    const STEPS=[{"titulo": "Preparar el chasis y clasificar fijaciones", "objetivo": "Comenzar sobre una base estable y evitar mezclar pernos, bujes y separadores.", "acciones": ["Estabiliza el chasis antes de montar componentes.", "Agrupa pernos, bujes y separadores por conjunto.", "Compara soportes y recorridos con la foto original.", "Presenta cada fijación sin forzar la rosca."], "verificar": ["El chasis permanece estable y sin posibilidad de rodar.", "Las fijaciones están separadas por conjunto.", "Ningún cable o manguera queda debajo de un soporte."], "foto": "assets/foto-01.webp", "video": "assets/motor.mp4", "alerta": "Batería desconectada, combustible cerrado y motor frío durante todo el armado.", "src": "assets/foto-01.webp", "width": 720, "height": 960, "numero": 1}, {"titulo": "Montar suspensión y amortiguador trasero", "objetivo": "Dejar el conjunto trasero presentado con sus bujes y separadores en la orientación original.", "acciones": ["Ubica el amortiguador según la foto original.", "Instala bujes y separadores en su posición correspondiente.", "Presenta los pernos sin realizar el apriete final.", "Mueve la suspensión lentamente para detectar roces."], "verificar": ["Los bujes y separadores están presentes.", "El amortiguador no roza cables ni partes del chasis.", "Las fijaciones coinciden con la pieza; el torque debe verse en la pieza o manual del fabricante."], "foto": "assets/foto-02.webp", "alerta": "No uses una medida de apriete tomada de otro modelo.", "src": "assets/foto-02.webp", "width": 720, "height": 960, "numero": 2}, {"titulo": "Instalar soportes de tanque y asiento", "objetivo": "Recuperar la estructura superior sin pellizcar cableado ni mangueras.", "acciones": ["Orienta el soporte igual que en la foto original.", "Pasa cables y mangueras por su ruta antes de cerrar el espacio.", "Presenta el tanque y el asiento para comprobar alineación.", "Retira nuevamente las piezas superiores si falta acceso a otros conjuntos."], "verificar": ["Los orificios coinciden sin forzar las piezas.", "No hay cables ni mangueras pellizcados.", "El soporte queda orientado como en la foto."], "foto": "assets/foto-03.webp", "alerta": "No cierres definitivamente tanque, asiento o plásticos hasta terminar cableado y combustible.", "src": "assets/foto-03.webp", "width": 720, "height": 960, "numero": 3}, {"titulo": "Armar rótulas y dirección", "objetivo": "Restablecer una dirección libre, segura y sin juego perceptible.", "acciones": ["Monta las rótulas en la orientación mostrada.", "Coloca tuercas, contratuercas y pasadores correspondientes.", "Centra las ruedas visualmente antes del ajuste final.", "Gira la dirección de tope a tope con el vehículo inmovilizado."], "verificar": ["La dirección recorre ambos lados sin punto duro.", "No existe juego evidente en rótulas o terminales.", "Los seguros y pasadores están instalados."], "foto": "assets/foto-04.webp", "alerta": "No circular si falta un seguro, existe juego o la dirección se traba.", "src": "assets/foto-04.webp", "width": 720, "height": 960, "numero": 4}, {"titulo": "Centrar manillar y mandos", "objetivo": "Instalar el manillar en su orientación original y conservar recorrido libre de cables.", "acciones": ["Orienta la abrazadera como muestra la foto.", "Centra el manillar antes del apriete.", "Presenta mandos y cables sin realizar ajustes definitivos.", "Gira el manillar para comprobar que ningún cable se tensa."], "verificar": ["El manillar queda centrado con la rueda delantera.", "Los cables mantienen holgura en ambos topes.", "Las abrazaderas apoyan de forma uniforme."], "foto": "assets/foto-05.webp", "alerta": "Consulta la pieza o manual del fabricante para el apriete; no copies un torque del Tao G125.", "src": "assets/foto-05.webp", "width": 720, "height": 960, "numero": 5}, {"titulo": "Presentar motor y soportes", "objetivo": "Alinear el motor con el chasis sin usar los pernos para corregir una mala posición.", "acciones": ["Identifica el motor y sus puntos de anclaje con la foto.", "Apoya el motor de forma segura antes de insertar pernos.", "Alinea todos los soportes y presenta primero las fijaciones.", "Revisa culata y cilindro por suciedad o señales de fuga."], "verificar": ["Todos los pernos entran sin obligarlos ni cruzar roscas.", "El motor queda apoyado en sus soportes, no en cables o mangueras.", "No se observan piezas sueltas ni entradas abiertas."], "foto": "assets/foto-06.webp", "alerta": "No arranques el motor en esta etapa. El torque debe verificarse en la pieza o manual del fabricante.", "src": "assets/foto-06.webp", "width": 720, "height": 960, "numero": 6}, {"titulo": "Instalar piñón, cadena y pedal", "objetivo": "Recuperar la transmisión final con piñón y corona alineados.", "acciones": ["Compara la orientación del piñón con la foto original.", "Pasa la cadena por la misma ruta del desmontaje.", "Alinea visualmente piñón y corona antes de tensar.", "Monta el pedal conservando separación respecto de cadena y chasis."], "verificar": ["La cadena asienta correctamente en piñón y corona.", "La rueda gira sin trabas ni salto visible de la cadena.", "La holgura se verificó en la pieza o manual del fabricante."], "foto": "assets/foto-07.webp", "alerta": "No uses una medida de tensión tomada de una referencia similar sin confirmarla para esta unidad.", "src": "assets/foto-07.webp", "width": 720, "height": 960, "numero": 7}, {"titulo": "Conectar carburador, admisión y escape", "objetivo": "Cerrar admisión y escape manteniendo combustible y cables lejos del calor.", "acciones": ["Instala carburador y juntas según la orientación original.", "Conecta mangueras por forma y recorrido, no solo por color.", "Monta el escape con sus juntas y soportes.", "Separa mangueras y cableado de las zonas calientes."], "verificar": ["Admisión y escape quedan cerrados con sus juntas.", "Las mangueras no están dobladas, sueltas ni pellizcadas.", "No hay combustible abierto ni olor a fuga."], "foto": "assets/foto-08.webp", "alerta": "Mantén el combustible cerrado. No pruebes estanqueidad con el motor caliente.", "src": "assets/foto-08.webp", "width": 720, "height": 960, "numero": 8}, {"titulo": "Ordenar cableado bajo el asiento", "objetivo": "Reproducir la ruta original del mazo y mantenerlo lejos de movimiento y calor.", "acciones": ["Extiende el mazo siguiendo la foto original.", "Conecta terminales por forma, posición y función.", "Sujeta el cableado lejos de cadena, rueda, amortiguador y escape.", "Deja accesibles fusible y conectores de revisión."], "verificar": ["Ningún cable cruza una parte móvil o caliente.", "Los conectores quedan firmes y sin terminales expuestos.", "El mazo no queda atrapado por asiento, tanque o soporte."], "foto": "assets/foto-09.webp", "alerta": "La batería continúa desconectada; no confíes únicamente en los colores de los cables.", "src": "assets/foto-09.webp", "width": 720, "height": 960, "numero": 9}, {"titulo": "Conectar mandos y cableado del manillar", "objetivo": "Instalar interruptores, acelerador y cables sin limitar la dirección.", "acciones": ["Ubica cada mando en la posición mostrada.", "Conecta interruptores y terminales por su forma y ubicación.", "Ajusta el recorrido de los cables sin tensarlos.", "Comprueba que el acelerador regrese solo con el manillar en ambos topes."], "verificar": ["El acelerador vuelve por sí mismo.", "Los cables no se tensan al girar la dirección.", "Los mandos quedan firmes y sus conectores protegidos."], "foto": "assets/foto-10.webp", "alerta": "No conectes la batería si hay aislamiento roto, terminales sueltos o dudas de polaridad.", "src": "assets/foto-10.webp", "width": 720, "height": 960, "numero": 10}, {"titulo": "Lista previa al primer arranque", "objetivo": "Completar pruebas en frío antes de conectar batería, abrir combustible o intentar arrancar.", "acciones": ["Revisa visualmente todas las fijaciones y seguros.", "Acciona dirección, suspensión, acelerador y frenos con el motor apagado.", "Gira las ruedas y observa cadena, piñón y corona.", "Comprueba polaridad, conectores y ausencia de fugas.", "Solicita revisión mecánica si falta una especificación crítica."], "verificar": ["Dirección libre, sin juego ni puntos duros.", "Freno delantero y trasero actúan y liberan.", "Ruedas y cadena se mueven sin roce o traba anormal.", "Acelerador retorna solo en todas las posiciones del manillar.", "No hay fugas de combustible, aceite o líquido de freno.", "Batería y combustible siguen desconectados hasta terminar esta lista."], "foto": "assets/foto-01.webp", "alerta": "No arranques ni circules si una casilla no puede confirmarse. Este orden es PROPUESTO y debe validarlo el dueño.", "src": "assets/foto-01.webp", "width": 720, "height": 960, "numero": 11}];
+    const KEY='xyst405t-mobile-progress-v1';
+    let state={step:0,checks:{}};try{const old=JSON.parse(localStorage.getItem(KEY));if(old?.checks)state=old}catch{}
+    const $=id=>document.getElementById(id); let current=Math.min(Math.max(Number(state.step)||0,0),STEPS.length-1);
+    function save(){state.step=current;try{localStorage.setItem(KEY,JSON.stringify(state))}catch{document.querySelector("footer").textContent="Progreso solo en memoria. Confirma los torques del componente."}}
+    function allChecks(){return STEPS.reduce((n,s)=>n+s.verificar.length,0)}
+    function updateProgress(){const done=Object.values(state.checks).filter(Boolean).length,pct=Math.round(done/allChecks()*100);$('progress').value=pct;$('progressText').textContent=pct+'%'}
+    function render(){const s=STEPS[current];$('kicker').textContent=`Paso ${current+1} de ${STEPS.length}`;$('title').textContent=s.titulo;$('objective').textContent=s.objetivo;$('alert').textContent='Atención: '+s.alerta;$('actions').replaceChildren(...s.acciones.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
+      const checks=s.verificar.map((x,i)=>{const label=document.createElement('label');label.className='check';const input=document.createElement('input');input.type='checkbox';const key=current+'-'+i;input.checked=Boolean(state.checks[key]);input.addEventListener('change',()=>{state.checks[key]=input.checked;save();updateProgress()});const span=document.createElement('span');span.textContent=x;label.append(input,span);return label});$('checks').replaceChildren(...checks);
+      const img=$('photo');img.src=s.src;img.width=s.width;img.height=s.height;img.alt='Paso '+(current+1)+': '+s.titulo;img.loading=current===0?'eager':'lazy';$('stepSelect').value=String(current);$('prev').disabled=current===0;$('next').textContent=current===STEPS.length-1?'Revisar desde inicio':'Siguiente →';save();updateProgress();if(document.readyState!=='loading')document.querySelector('header').scrollIntoView({block:'start'})}
+    STEPS.forEach((s,i)=>{const o=document.createElement('option');o.value=i;o.textContent=String(i+1).padStart(2,'0')+'. '+s.titulo;$('stepSelect').append(o)});
+    $('go').addEventListener('click',()=>{current=Number($('stepSelect').value);render()});$('stepSelect').addEventListener('change',()=>{current=Number($('stepSelect').value);render()});$('prev').addEventListener('click',()=>{if(current>0){current--;render()}});$('next').addEventListener('click',()=>{current=current<STEPS.length-1?current+1:0;render()});$('photo').addEventListener('click',()=>window.open($('photo').src,'_blank','noopener'));
+    render();
+  </script>
+<script>
+function startWorkshop([guide,pics,mobile]){
+ const css=document.createElement('style')
+ css.textContent=`
+ .workshop{background:#f0f7f6;color:#123936;border-left:4px solid #087469;border-radius:10px;padding:16px;margin:16px 0;line-height:1.5;min-width:0;font-size:17px}
+ .workshop strong{display:block;font-size:19px;line-height:1.32;margin:.5em 0}
+ .workshop small{font-weight:800;letter-spacing:.07em;color:#14635b}
+ .workshop select,.workshop textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;background:white;color:#123936;font:inherit;border:1px solid #769692;border-radius:8px;padding:10px;margin:8px 0}
+ .workshop label{display:block;font-weight:600;margin-top:12px}
+ .workshop summary{cursor:pointer;font-weight:700;padding:10px 0}
+ .workshop a{color:#07566d;text-decoration:underline}
+ .workshop img{display:block;position:static;width:100%;height:auto;max-height:360px;object-fit:contain;background:#17322f;border-radius:8px;margin:10px 0 4px}
+ .workshop output{display:block;background:white;border-radius:8px;padding:12px;margin:10px 0}
+ .workshop [hidden]{display:none}
+ .wk-jump{display:inline-block;color:#fff;background:#116459;border:1px solid #fff;border-radius:9px;font-size:16px;padding:10px 14px;margin:6px 0;cursor:pointer}
+ `
+ document.head.append(css)
+ const key='xyst405t-taller-1'
+ let data={}
+ try{data=JSON.parse(localStorage.getItem(key))||{}}catch{}
+ const selector=mobile?'#objective':'.step-panel .objective'
+ const jump=document.createElement('button')
+ jump.className='wk-jump'
+ jump.textContent='Consultar paso 07 · Cadena'
+ document.querySelector(mobile?'header nav':'[data-index]').closest(mobile?'nav':'ul,ol,nav,aside').before(jump)
+ jump.onclick=()=>{
+  if(mobile){const sel=document.querySelector('#stepSelect');sel.value='6';sel.dispatchEvent(new Event('change'))}
+  else document.querySelector('[data-index="6"]').click()
+  requestAnimationFrame(()=>document.querySelector('#wk6').scrollIntoView({block:'center'}))
+ }
+ function draw(el,i){
+  const [name,q,yes,no]=guide[i],chain=i===6
+  const box=document.createElement('section')
+  box.className='workshop';box.id='wk'+i
+  el.nextElementSibling?.classList.contains('workshop')&&el.nextElementSibling.remove()
+  el.after(box)
+  box.innerHTML=`<small>GUÍA DE TALLER · ${name.toUpperCase()}</small>
+  ${chain?`<p>13 dic 2026 · Volviste a colocar el piñón anterior, marcado 420 / 14T. Corona y cadena originales. Mantén la cadena remachada cerrada.</p>
+  <b>Motor apagado y chasis estable. No uses la prensa ni gires la rueda para obligar a la cadena a subir.</b>`:''}
+  <label><strong>${q}</strong><select><option>Por comprobar</option><option>${chain?'Sí, asentó en ambos':'Sí, coincide'}</option><option>${chain?'No alcanza o queda encima':'No coincide'}</option></select></label>
+  <output aria-live="polite"></output>
+  ${chain?`<div class="sym" hidden><label>¿Dónde se detiene?<select><option>Ubicar el punto</option><option>Abajo de la corona</option><option>En el rodillo o la pletina</option><option>Queda tirante o no llega</option><option>Se desvía hacia un lado</option></select></label><output></output></div>
+  <details open><summary>Comparar con el desmontaje · 5 fotos</summary>
+  <a href="assets/taller-20250927_202105.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/taller-20250927_202105.webp" alt="Piñón original · compara la cara exterior y la placa de dos pernos.">Piñón original · compara la cara exterior y la placa de dos pernos.</a><a href="assets/taller-20250922_221437.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/taller-20250922_221437.webp" alt="Corona · observa cómo se apoyaba la cadena antes de desmontar.">Corona · observa cómo se apoyaba la cadena antes de desmontar.</a><a href="assets/taller-20250923_153220.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/taller-20250923_153220.webp" alt="Tramo inferior · localiza el rodillo respecto del bastidor.">Tramo inferior · localiza el rodillo respecto del bastidor.</a><a href="assets/taller-20250923_153223.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/taller-20250923_153223.webp" alt="Segundo ángulo del rodillo · la foto no determina su regulación.">Segundo ángulo del rodillo · la foto no determina su regulación.</a><a href="assets/taller-20250928_133350.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/taller-20250928_133350.webp" alt="Vista general del basculante durante el desmontaje. La cadena ya está suelta.">Vista general del basculante durante el desmontaje. La cadena ya está suelta.</a></details>
+  <details><summary>Qué falta verificar y fuentes</summary>El espacio de una ranura no confirma recorrido útil del portaeje. La función del perno con resorte, el par de apriete y la holgura siguen sin confirmar. No ajustes por ensayo. Verifica la retención del piñón y solicita revisión mecánica antes de usarlo.
+  <p><a href="https://www.didchain.com/blogs/news/d-i-d-chain-maintenance" target="_blank" rel="noopener">D.I.D · alineación y desgaste</a> (criterios generales).</p>
+  <a href="https://skybike.ua/cep-privoda-sadnego-kolesa-420-94/" target="_blank" rel="noopener">Skybike · catálogo Panda 110</a>. La ficha de venta no determina la longitud de tu cadena. El PDF Tao G125 es de otro modelo.</details>`:''}
+  <details><summary>Mis notas de este paso</summary><textarea rows="3" aria-label="Observaciones del paso" placeholder="Qué vi, qué falta y qué pieza comparé"></textarea><span></span></details>
+  <small class="status"></small>`
+  const [answer,sym]=box.querySelectorAll('select'),[out,tip]=box.querySelectorAll('output'),note=box.querySelector('textarea')
+  const saved=data[i]||{}
+  answer.selectedIndex=saved.a||0
+  if(sym)sym.selectedIndex=saved.s||0
+  note.value=saved.n||''
+  function update(save){
+   const a=answer.selectedIndex
+   out.textContent=[chain?'Mira de lado, sin mover la transmisión. Comprueba si los rodillos quedan entre los dientes en la parte inferior de la corona o si la cadena pasa por delante.':'Primero compara la foto con tu montaje. Si no puedes verlo, deja la comprobación abierta.',yes,no][a]
+   if(sym){
+    box.querySelector('.sym').hidden=a!==2
+    tip.textContent=['Compara el punto de contacto con las fotos inferiores.','Distingue si los rodillos descansan sobre las puntas o si la cadena pasa por fuera de la corona. No hagas palanca.','Busca contacto con el borde de la pletina y compara la ruta con las dos vistas del rodillo. No retires la guía.','No deduzcas que faltan eslabones. Hace falta identificar la regulación y el límite real del portaeje antes de soltar fijaciones.','Observa desde atrás si el tramo recto se desvía al entrar en la corona. Comprueba orientación y separadores con un mecánico antes de ajustar.'][sym.selectedIndex]
+   }
+   if(save){
+    data[i]={a,s:sym?.selectedIndex||0,n:note.value}
+    const status=box.querySelector('.status')
+    try{localStorage.setItem(key,JSON.stringify(data));status.textContent='Guardado en este dispositivo'}catch{status.textContent='Solo en esta sesión'}
+   }
+  }
+  box.onchange=()=>update(true);note.oninput=()=>update(true);update(false)
+ }
+ if(mobile){
+  const el=document.querySelector(selector),refresh=()=>draw(el,Number(document.querySelector('#stepSelect').value))
+  new MutationObserver(refresh).observe(el,{childList:true});refresh()
+ }else document.querySelectorAll(selector).forEach(draw)
+ const next=document.getElementById(mobile?'next':'nextBtn')
+ next.addEventListener('click',e=>{
+  const host=mobile?document.querySelector('article'):document.querySelector('.step-panel:not([hidden])')
+  const answer=host.querySelector('.workshop select')
+  const missing=mobile&&host.querySelector('input[type=checkbox]:not(:checked)')
+  if(answer.selectedIndex===2||(answer.closest('#wk6')&&answer.selectedIndex!==1)||missing){
+   e.stopImmediatePropagation()
+   const target=answer.selectedIndex!==1&&(answer.closest('#wk6')||answer.selectedIndex===2)?answer:missing
+   target.focus();target.scrollIntoView({block:'center'})
+   host.querySelector('.workshop .status').textContent=target===answer?'Resuelve la comprobación antes de avanzar.':'Faltan casillas de verificación.'
+  }
+ },true)
+}
+
+startWorkshop([[["Chasis y fijaciones", "¿Puedes ubicar cada perno y separador en su conjunto original?", "Compara ambos lados del bastidor y registra el orden de las arandelas por punto de montaje.", "Separa las piezas dudosas por zona. No uses un perno solo porque entra en la rosca."], ["Suspensión", "¿Los dos extremos del amortiguador coinciden con las fotos, incluidos los separadores?", "Comprueba visualmente que el resorte no toca cables ni mangueras.", "Detente si hay una oreja doblada o un espacio lateral sin explicar. No comprimas el resorte para corregirlo."], ["Tanque y asiento", "¿Se reconocen las gomas de apoyo y el paso de las mangueras?", "Revisa debajo del asiento que el mazo quede libre de los puntos de apoyo.", "Mantén el tanque sin combustible. Localiza la goma o el soporte faltante antes de apretar."], ["Dirección", "¿Coinciden las fijaciones y seguros de cada lado con el desmontaje?", "Revisa que los fuelles estén íntegros y las líneas de freno queden libres.", "Si falta un seguro o una rótula tiene juego, deja la dirección fuera de servicio hasta revisión mecánica."], ["Manillar", "¿Los cables quedan libres en ambos extremos del giro?", "Con el motor apagado, comprueba que el acelerador vuelva solo al soltarlo.", "Identifica dónde se tensa la funda. No arranques si el mando se traba."], ["Motor", "¿Cada anclaje apoya sin huecos ni soportes deformados?", "Registra qué aprietes cuentan con valor documentado. Un perno apretado sigue sin verificar si falta ese dato.", "No uses los pernos para acercar soportes separados. Compara casquillos y orientación con el desmontaje."], ["Transmisión", "Con el piñón viejo puesto, ¿la cadena cerrada alcanzó y asentó en ambos engranajes?", "Mantén el motor apagado. Compara el marcado, los dientes y la posición lateral de ambos piñones. Que alcance con el viejo orienta la revisión hacia el repuesto o su montaje. No demuestra que el viejo sea apto para circular.", "No fuerces el último tramo. Revisa abajo dónde queda la cadena respecto de la corona y del rodillo. Si tampoco alcanza con el original, la diferencia entre piñones por sí sola no explica el problema."], ["Admisión y escape", "¿Puedes seguir cada manguera desde su origen hasta su destino?", "Comprueba visualmente que las uniones y abrazaderas estén completas y lejos del escape.", "No tapes ni conectes una manguera por descarte. Identifica si es alimentación, ventilación o drenaje con documentación del carburador."], ["Bajo el asiento", "¿Cada ramal conserva su recorrido sin quedar atrapado por el asiento?", "Revisa los puntos de roce con el amortiguador y las aristas del chasis.", "Deja la batería desconectada. Identifica el primer cruce dudoso y compara el ramal con la foto antes de fijarlo."], ["Mandos eléctricos", "¿Coinciden la llave del conector, el número de pines y la función documentada?", "Comprueba que los terminales no estén hundidos y que el mazo no tire al girar.", "Aísla el conector dudoso sin energizarlo. El color por sí solo no identifica la función."], ["Revisión en frío", "¿Se verificaron frenos, dirección, ruedas, transmisión y aprietes con datos aplicables?", "Revisa los registros de los pasos anteriores con un mecánico antes del primer arranque. Completar la lista no certifica el armado.", "Vuelve al primer punto sin comprobar. Mantén el vehículo fuera de servicio y sin alimentación hasta resolverlo."]], [["assets/taller-20250927_202105.webp", "Piñón original · compara la cara exterior y la placa de dos pernos."], ["assets/taller-20250922_221437.webp", "Corona · observa cómo se apoyaba la cadena antes de desmontar."], ["assets/taller-20250923_153220.webp", "Tramo inferior · localiza el rodillo respecto del bastidor."], ["assets/taller-20250923_153223.webp", "Segundo ángulo del rodillo · la foto no determina su regulación."], ["assets/taller-20250928_133350.webp", "Vista general del basculante durante el desmontaje. La cadena ya está suelta."]], true]);</script></body>
+</html>

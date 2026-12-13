@@ -1,0 +1,117 @@
+<style>
+#ayuda,.aux{max-width:736px;margin:14px auto;padding:16px;scroll-margin-top:95px}
+#ayuda{background:#103530;color:#f7fffa;border-radius:18px;box-shadow:0 8px 24px #132e2720}
+#ayuda h2{font-size:clamp(23px,5vw,32px);line-height:1.14;margin:8px 0;color:white}
+#ayuda small{color:#ace2cc;font-weight:700;letter-spacing:.055em}
+#ayuda p{margin:9px 0}
+#ayuda form,.arow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#ayuda button,#ayuda select,#ayuda input,.afile{min-height:44px;border:1px solid #639488;border-radius:10px;padding:9px 12px;background:#17483f;color:#fff;max-width:100%;font:inherit;cursor:pointer}
+#ayuda button:hover,.afile:hover{background:#226256}
+#ayuda input[type=search]{background:white;color:#132e28;min-width:120px;flex:1;cursor:text}
+#ayuda .primary{background:#ffe096;color:#222e25;font-weight:800;border:none}
+#ayuda select{width:100%;background:#133730}
+#ayuda .reply{background:#f4fbf9;color:#17362e;border-radius:12px;padding:14px;margin-top:12px}
+#ayuda .reply button{background:#115448}
+#ayuda .reply button[aria-pressed=true]{background:#ffe096;color:#123}
+#ayuda .reply h3{margin:0;color:#13493c}
+#ayuda .stop{border-left:4px solid #ac4929;background:#fff1e7;color:#762708;padding:10px}
+#ayuda .media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:8px}
+#ayuda .media a{color:#17483f;font-size:14px;font-weight:650}
+#ayuda .media img{width:100%;height:160px;object-fit:contain;background:#102d2b;border-radius:8px;display:block}
+#ayuda video{width:100%;max-height:52vh;background:#0d2927;border-radius:10px;display:block}
+#ayuda summary,.aux>summary{cursor:pointer;font-weight:700;min-height:44px;padding:10px 0}
+#ayuda .status{font-size:14px;color:#bcdfd6}
+#ayuda [hidden]{display:none}
+.aux{background:white;border-radius:14px;padding:6px 14px}
+#asback{display:block;text-align:center;padding:10px;color:#135647;font-weight:bold}
+#ayuda .afile{position:relative;display:inline-block}
+.afile input{position:absolute;inset:0;opacity:0;width:100%}
+.afile:focus-within{outline:3px solid orange}
+@media(max-width:760px){#ayuda,.aux{margin:10px}#ayuda{padding:13px}#ayuda .reply{padding:10px}}
+
+#ayuda{padding:18px;background:#123d39}
+#ayuda h2{margin:0;font-size:26px}
+#ayuda #azona{font-weight:700;margin-top:6px}
+#ayuda .reply{padding:14px}
+#ayuda .reply h3{font-size:21px;line-height:1.25;margin-bottom:10px}
+#ayuda .reply small{color:#24625b}
+#ayuda .reply .modes{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:0 0 15px}
+#ayuda .modes button{padding:5px;background:#e0efea;color:#123d39;font-size:15px}
+#ayuda .reply .lead img{display:block;width:100%;height:clamp(170px,31vh,360px);object-fit:contain;background:#142828;border-radius:10px}
+#ayuda .lead{display:block;color:#175a52;font-weight:650;font-size:15px}
+#ayuda .reply .choice{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+#ayuda .choice button{flex:1 1 110px}
+#ayuda .reply #orient{padding:12px;border-radius:8px;background:#e2f1eb;scroll-margin-top:95px}
+#ayuda .reply #orient:empty{display:none}
+#ayuda #ago{width:100%;margin-top:10px}
+#ayuda .afile{margin-top:12px}
+#ayuda #mine img{max-height:240px}
+#ayuda #ares{scroll-margin-top:85px}
+#ayuda #aclips{margin:8px 0}
+#ayuda details summary{line-height:1.45}
+#ayuda textarea{width:100%;padding:10px;font:inherit;border:1px solid #528076;border-radius:8px}
+#manual{max-width:760px;margin:auto;padding-bottom:95px}
+#manual>summary{padding:15px;color:#154941;cursor:pointer;font-weight:bold;text-align:center;background:white;border-radius:12px}
+#manual:not([open]) .actions{display:none}
+#manual .actions{position:sticky;bottom:0}
+#manual header{scroll-margin-top:80px}
+@media(max-width:520px){#ayuda{padding:12px;margin:6px}#ayuda .reply{padding:11px}.safety{font-size:12px}}
+
+#ayuda .choice button,#ayuda .modes button,#ayuda #dudas button,#ayuda #seguir,#ayuda #abrirDudas{min-height:56px;line-height:1.2}
+#ayuda .choice:empty{display:none}
+#ayuda .choice:has([data-choice], [data-answer]){position:sticky;bottom:0;z-index:3;background:#f4fbf9;padding:8px 0;gap:10px;border-top:1px solid #bdd5cf}
+#ayuda .choice [data-choice=no],#ayuda .choice [data-answer="2"],#ayuda .choice [data-answer="3"]{background:#fff0d8;color:#703909;border-color:#aa6726}
+#ayuda .choice [data-answer]{flex:1 1 65px;padding:6px;font-size:16px}
+#ayuda #dudas button{display:block;text-align:left;width:100%;margin:8px 0}
+#ayuda #dudas{max-height:45vh;overflow:auto}
+#ayuda #recuerdo{font-size:16px;margin:6px 0}
+#ayuda #volver{display:flex;gap:10px}
+#ayuda #volver button{flex:1}
+#visor{width:96vw;max-width:1100px;padding:8px;background:#102825;color:white;border:0;border-radius:14px}
+#visor::backdrop{background:#041814e8}
+#visor button{background:#fff;color:#123d39;min-height:56px;border-radius:9px;font-weight:bold;padding:12px;margin:4px}
+#visor div{overflow:auto;height:68vh}
+#visor img{display:block;width:100%;height:100%;object-fit:contain;max-width:none}
+#visor .zoom img{width:200%;height:auto}
+#visor p{margin:6px}
+#ayuda .reply #orient{scroll-margin-bottom:140px}
+
+#ayuda #ruta{margin:12px 0;padding:10px;background:#204d47;border-radius:14px}
+#ayuda #ruta>summary{background:#ffe096;color:#173c35;text-align:center;border-radius:9px;font-size:18px;padding:14px 5px}
+#ayuda #ruta button,#ayuda #ruta .afile{min-height:52px;margin:4px 0}
+#shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:8px}
+#shots img{width:100%;height:125px;object-fit:contain;background:#102924;border-radius:8px}
+#shots button,#parts select,#plan button{width:100%}
+#ayuda #parts label{display:block;margin:10px 0}
+#ayuda #plan{scroll-margin-top:88px}
+#ayuda #plan .primary{background:#ffdf91;color:#233e33}
+#ayuda #plan p{overflow-wrap:anywhere}
+#ayuda #proposal{color:#ffe8b5}
+</style>
+<section id="ayuda" aria-label="Asistente de taller">
+<small>XYST405T · ASISTENTE LOCAL</small>
+<h2>Guía de armado</h2>
+<details id="ruta">
+<summary>¿Qué sigue? · Usar fotos</summary>
+<p>Agrega hasta 6 fotos. Sirven una vista de lado, otra desde atrás y un detalle de la pieza. Puedes continuar sin fotos.</p>
+<div class="arow"><label class="afile">Tomar foto<input id="snap" type="file" accept="image/*" capture="environment"></label>
+<label class="afile">Elegir fotos<input id="album" type="file" multiple accept="image/*"></label></div>
+<div id="shots"></div>
+<p id="vmsg" role="status">Las fotos quedan en esta pantalla hasta que las quites o recargues.</p>
+<div id="proposal"></div>
+<div id="plan" class="reply" aria-live="polite"></div>
+<details id="inventory"><summary>Corregir lo que ya está armado</summary><div id="parts"></div></details>
+</details>
+<p id="recuerdo"></p><div id="volver"><button class="primary" id="seguir">Continuar</button><button id="abrirDudas" aria-expanded="false" aria-controls="dudas">Mis dudas</button></div>
+<div id="dudas" hidden></div><details id="consulta"><summary>Preguntar al asistente</summary>
+<form id="ayform"><input type="search" aria-label="Pregunta de taller" placeholder="La cadena no alcanza" maxlength="240" required><button class="primary">Buscar</button></form>
+<div class="arow" id="atajos"><button data-q="cadena no alcanza">Cadena</button><button data-q="cables sueltos">Cables</button><button data-q="amortiguador">Suspensión</button><button data-q="frenos">Frenos</button></div></details>
+<select id="azona" aria-label="Elegir conjunto"></select>
+<div id="ares" class="reply" aria-live="polite"></div>
+<p class="status">La IA local clasifica tu consulta y recupera referencias del manual. Las fotos se comparan con referencias locales. El resultado requiere tu confirmación. Tus fotos no salen de este dispositivo.</p>
+</section>
+<details class="aux"><summary>Revisar anclajes y aprietes · 3 controles</summary>__REVISION__</details>
+<a id="asback" href="#ayuda">↑ Volver al asistente</a>
+<dialog id="visor" aria-label="Detalle de la foto"><button id="cerrarFoto">Cerrar</button><button id="zoomFoto">Ampliar 2×</button><p></p><div><img alt=""></div></dialog>
+<script defer src="retomar.js"></script>
+<script defer src="asistente.js"></script>

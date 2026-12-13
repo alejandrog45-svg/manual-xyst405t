@@ -1,0 +1,238 @@
+[
+  {
+    "titulo": "Preparar el chasis y clasificar fijaciones",
+    "objetivo": "Comenzar sobre una base estable y evitar mezclar pernos, bujes y separadores.",
+    "acciones": [
+      "Estabiliza el chasis antes de montar componentes.",
+      "Agrupa pernos, bujes y separadores por conjunto.",
+      "Compara soportes y recorridos con la foto original.",
+      "Presenta cada fijación sin forzar la rosca."
+    ],
+    "verificar": [
+      "El chasis permanece estable y sin posibilidad de rodar.",
+      "Las fijaciones están separadas por conjunto.",
+      "Ningún cable o manguera queda debajo de un soporte."
+    ],
+    "foto": "assets/foto-01.webp",
+    "video": "assets/motor.mp4",
+    "alerta": "Batería desconectada, combustible cerrado y motor frío durante todo el armado.",
+    "src": "assets/foto-01.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 1
+  },
+  {
+    "titulo": "Montar suspensión y amortiguador trasero",
+    "objetivo": "Dejar el conjunto trasero presentado con sus bujes y separadores en la orientación original.",
+    "acciones": [
+      "Ubica el amortiguador según la foto original.",
+      "Instala bujes y separadores en su posición correspondiente.",
+      "Presenta los pernos sin realizar el apriete final.",
+      "Mueve la suspensión lentamente para detectar roces."
+    ],
+    "verificar": [
+      "Los bujes y separadores están presentes.",
+      "El amortiguador no roza cables ni partes del chasis.",
+      "Las fijaciones coinciden con la pieza; el torque debe verse en la pieza o manual del fabricante."
+    ],
+    "foto": "assets/foto-02.webp",
+    "alerta": "No uses una medida de apriete tomada de otro modelo.",
+    "src": "assets/foto-02.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 2
+  },
+  {
+    "titulo": "Instalar soportes de tanque y asiento",
+    "objetivo": "Recuperar la estructura superior sin pellizcar cableado ni mangueras.",
+    "acciones": [
+      "Orienta el soporte igual que en la foto original.",
+      "Pasa cables y mangueras por su ruta antes de cerrar el espacio.",
+      "Presenta el tanque y el asiento para comprobar alineación.",
+      "Retira nuevamente las piezas superiores si falta acceso a otros conjuntos."
+    ],
+    "verificar": [
+      "Los orificios coinciden sin forzar las piezas.",
+      "No hay cables ni mangueras pellizcados.",
+      "El soporte queda orientado como en la foto."
+    ],
+    "foto": "assets/foto-03.webp",
+    "alerta": "No cierres definitivamente tanque, asiento o plásticos hasta terminar cableado y combustible.",
+    "src": "assets/foto-03.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 3
+  },
+  {
+    "titulo": "Armar rótulas y dirección",
+    "objetivo": "Restablecer una dirección libre, segura y sin juego perceptible.",
+    "acciones": [
+      "Monta las rótulas en la orientación mostrada.",
+      "Coloca tuercas, contratuercas y pasadores correspondientes.",
+      "Centra las ruedas visualmente antes del ajuste final.",
+      "Gira la dirección de tope a tope con el vehículo inmovilizado."
+    ],
+    "verificar": [
+      "La dirección recorre ambos lados sin punto duro.",
+      "No existe juego evidente en rótulas o terminales.",
+      "Los seguros y pasadores están instalados."
+    ],
+    "foto": "assets/foto-04.webp",
+    "alerta": "No circular si falta un seguro, existe juego o la dirección se traba.",
+    "src": "assets/foto-04.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 4
+  },
+  {
+    "titulo": "Centrar manillar y mandos",
+    "objetivo": "Instalar el manillar en su orientación original y conservar recorrido libre de cables.",
+    "acciones": [
+      "Orienta la abrazadera como muestra la foto.",
+      "Centra el manillar antes del apriete.",
+      "Presenta mandos y cables sin realizar ajustes definitivos.",
+      "Gira el manillar para comprobar que ningún cable se tensa."
+    ],
+    "verificar": [
+      "El manillar queda centrado con la rueda delantera.",
+      "Los cables mantienen holgura en ambos topes.",
+      "Las abrazaderas apoyan de forma uniforme."
+    ],
+    "foto": "assets/foto-05.webp",
+    "alerta": "Consulta la pieza o manual del fabricante para el apriete; no copies un torque del Tao G125.",
+    "src": "assets/foto-05.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 5
+  },
+  {
+    "titulo": "Presentar motor y soportes",
+    "objetivo": "Alinear el motor con el chasis sin usar los pernos para corregir una mala posición.",
+    "acciones": [
+      "Identifica el motor y sus puntos de anclaje con la foto.",
+      "Apoya el motor de forma segura antes de insertar pernos.",
+      "Alinea todos los soportes y presenta primero las fijaciones.",
+      "Revisa culata y cilindro por suciedad o señales de fuga."
+    ],
+    "verificar": [
+      "Todos los pernos entran sin obligarlos ni cruzar roscas.",
+      "El motor queda apoyado en sus soportes, no en cables o mangueras.",
+      "No se observan piezas sueltas ni entradas abiertas."
+    ],
+    "foto": "assets/foto-06.webp",
+    "alerta": "No arranques el motor en esta etapa. El torque debe verificarse en la pieza o manual del fabricante.",
+    "src": "assets/foto-06.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 6
+  },
+  {
+    "titulo": "Instalar piñón, cadena y pedal",
+    "objetivo": "Recuperar la transmisión final con piñón y corona alineados.",
+    "acciones": [
+      "Compara la orientación del piñón con la foto original.",
+      "Pasa la cadena por la misma ruta del desmontaje.",
+      "Alinea visualmente piñón y corona antes de tensar.",
+      "Monta el pedal conservando separación respecto de cadena y chasis."
+    ],
+    "verificar": [
+      "La cadena asienta correctamente en piñón y corona.",
+      "La rueda gira sin trabas ni salto visible de la cadena.",
+      "La holgura se verificó en la pieza o manual del fabricante."
+    ],
+    "foto": "assets/foto-07.webp",
+    "alerta": "No uses una medida de tensión tomada de una referencia similar sin confirmarla para esta unidad.",
+    "src": "assets/foto-07.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 7
+  },
+  {
+    "titulo": "Conectar carburador, admisión y escape",
+    "objetivo": "Cerrar admisión y escape manteniendo combustible y cables lejos del calor.",
+    "acciones": [
+      "Instala carburador y juntas según la orientación original.",
+      "Conecta mangueras por forma y recorrido, no solo por color.",
+      "Monta el escape con sus juntas y soportes.",
+      "Separa mangueras y cableado de las zonas calientes."
+    ],
+    "verificar": [
+      "Admisión y escape quedan cerrados con sus juntas.",
+      "Las mangueras no están dobladas, sueltas ni pellizcadas.",
+      "No hay combustible abierto ni olor a fuga."
+    ],
+    "foto": "assets/foto-08.webp",
+    "alerta": "Mantén el combustible cerrado. No pruebes estanqueidad con el motor caliente.",
+    "src": "assets/foto-08.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 8
+  },
+  {
+    "titulo": "Ordenar cableado bajo el asiento",
+    "objetivo": "Reproducir la ruta original del mazo y mantenerlo lejos de movimiento y calor.",
+    "acciones": [
+      "Extiende el mazo siguiendo la foto original.",
+      "Conecta terminales por forma, posición y función.",
+      "Sujeta el cableado lejos de cadena, rueda, amortiguador y escape.",
+      "Deja accesibles fusible y conectores de revisión."
+    ],
+    "verificar": [
+      "Ningún cable cruza una parte móvil o caliente.",
+      "Los conectores quedan firmes y sin terminales expuestos.",
+      "El mazo no queda atrapado por asiento, tanque o soporte."
+    ],
+    "foto": "assets/foto-09.webp",
+    "alerta": "La batería continúa desconectada; no confíes únicamente en los colores de los cables.",
+    "src": "assets/foto-09.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 9
+  },
+  {
+    "titulo": "Conectar mandos y cableado del manillar",
+    "objetivo": "Instalar interruptores, acelerador y cables sin limitar la dirección.",
+    "acciones": [
+      "Ubica cada mando en la posición mostrada.",
+      "Conecta interruptores y terminales por su forma y ubicación.",
+      "Ajusta el recorrido de los cables sin tensarlos.",
+      "Comprueba que el acelerador regrese solo con el manillar en ambos topes."
+    ],
+    "verificar": [
+      "El acelerador vuelve por sí mismo.",
+      "Los cables no se tensan al girar la dirección.",
+      "Los mandos quedan firmes y sus conectores protegidos."
+    ],
+    "foto": "assets/foto-10.webp",
+    "alerta": "No conectes la batería si hay aislamiento roto, terminales sueltos o dudas de polaridad.",
+    "src": "assets/foto-10.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 10
+  },
+  {
+    "titulo": "Lista previa al primer arranque",
+    "objetivo": "Completar pruebas en frío antes de conectar batería, abrir combustible o intentar arrancar.",
+    "acciones": [
+      "Revisa visualmente todas las fijaciones y seguros.",
+      "Acciona dirección, suspensión, acelerador y frenos con el motor apagado.",
+      "Gira las ruedas y observa cadena, piñón y corona.",
+      "Comprueba polaridad, conectores y ausencia de fugas.",
+      "Solicita revisión mecánica si falta una especificación crítica."
+    ],
+    "verificar": [
+      "Dirección libre, sin juego ni puntos duros.",
+      "Freno delantero y trasero actúan y liberan.",
+      "Ruedas y cadena se mueven sin roce o traba anormal.",
+      "Acelerador retorna solo en todas las posiciones del manillar.",
+      "No hay fugas de combustible, aceite o líquido de freno.",
+      "Batería y combustible siguen desconectados hasta terminar esta lista."
+    ],
+    "foto": "assets/foto-01.webp",
+    "alerta": "No arranques ni circules si una casilla no puede confirmarse. Este orden es PROPUESTO y debe validarlo el dueño.",
+    "src": "assets/foto-01.webp",
+    "width": 720,
+    "height": 960,
+    "numero": 11
+  }
+]
